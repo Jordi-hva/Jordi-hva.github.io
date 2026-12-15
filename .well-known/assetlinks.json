@@ -2,7 +2,7 @@
   "relation": ["delegate_permission/common.handle_all_urls"],
   "target": {
     "namespace": "android_app",
-    "package_name": "io.github.jordi_hva.twa",
+    "package_name": "io.github.jordi_hva.webxrhub",
     "sha256_cert_fingerprints": ["81:71:CD:39:88:85:D0:03:4A:DA:93:5E:A9:D0:52:A7:A9:BB:02:7E:45:2B:83:85:70:C6:E8:5B:DD:00:44:69"]
   }
 }]
